@@ -85,6 +85,15 @@
 .work-info > p {
   width: 90%;
 }
+.work-desc {
+  font-size: 14px;
+  line-height: 20px;
+  color: #adacac;
+  margin-top: 10px !important;
+  margin-bottom: 20px !important;
+  font-weight: 200;
+  width: 95%;
+}
 .work-image {
   display: flex;
   width: 100%;

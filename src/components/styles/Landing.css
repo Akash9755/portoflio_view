@@ -198,6 +198,15 @@
   color: var(--accentColor);
   margin: 0;
 }
+.landing-info-h3 {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+}
+.landing-h3-2 {
+  position: absolute;
+  top: 0;
+}
 .landing-info h2 {
   margin: 0;
   margin-top: -20px;
